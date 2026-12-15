@@ -23,6 +23,22 @@
 .best{font-size:11px;font-weight:800;color:#fff;background:var(--orange-ui);border-radius:3px;padding:2px 6px;letter-spacing:.02em}
 .dd{margin:4px 0 0!important;font-size:14px!important;line-height:1.65;color:var(--soft)!important}
 .pnote{font-size:14px!important;color:var(--soft)!important}
+.ans{margin:30px 0 0;border-left:4px solid var(--orange-ui);background:var(--cream);padding:20px 22px;border-radius:0 6px 6px 0}
+.ans-t{margin:0 0 6px!important;font-size:13px;font-weight:800;color:var(--orange)!important;letter-spacing:.02em}
+.ans p{margin:0;font-size:17px;line-height:1.8;color:var(--ink)}
+.art table{width:100%;border-collapse:collapse;margin:18px 0 22px;font-size:15px;line-height:1.6}
+.art caption{text-align:left;font-size:13px;font-weight:800;color:var(--soft);padding:0 0 8px}
+.art th,.art td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line2)}
+.facts th{width:110px;color:var(--soft);font-weight:700;white-space:nowrap}
+.dt thead th{font-size:13px;color:var(--soft);border-bottom:1.5px solid var(--ink)}
+.dtp td:nth-child(2){white-space:nowrap;font-weight:700}.dt td:first-child{min-width:7.5em;font-weight:700}
+.faq{margin-top:56px}.faq h2{margin-top:0!important}
+.faq details{border-bottom:1px solid var(--line2);padding:14px 0}.faq summary{cursor:pointer;font-weight:800;font-size:16px}
+.faq details p{margin:10px 0 0!important;font-size:15.5px}
+.src{margin:40px 0 0!important;font-size:13px!important;color:var(--mute)!important;border-top:1px solid var(--line2);padding-top:14px}
+.art figure img{width:100%;border-radius:6px;aspect-ratio:3/4;object-fit:cover}
+.ph2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.ph2 figure{margin:0}
+.list img{height:auto}
 .art figure{margin:20px 0}.art figcaption{font-size:13px;color:var(--mute);margin-top:8px}
 .card{margin:64px 0 0;border:1px solid var(--line);border-radius:8px;padding:26px}
 .card h2{margin:0;font-size:22px;font-weight:800}
@@ -39,5 +55,6 @@
 .bfoot{border-top:1px solid var(--line2);padding:28px 22px;text-align:center;font-size:13px;color:var(--mute);line-height:1.8}
 .bfoot a{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:640px){.bwrap h1{font-size:28px}.art{font-size:16px}.art h2{font-size:21px;margin-top:44px}
+ .art table{font-size:13.5px}.art th,.art td{padding:8px 6px}.facts th{width:84px}.ans p{font-size:15.5px}
  .dishes{grid-template-columns:1fr 1fr;gap:22px 12px}.dn{font-size:14px;gap:4px}.dp{margin-left:0;width:100%;font-size:13px}.dd{font-size:12.5px!important}
  .bnav{gap:16px;font-size:14px}.bhd .logo img{width:118px}.list a{grid-template-columns:108px 1fr;gap:14px}.list img{width:108px}.list b{font-size:16px}.list small{display:none}.card .btns{display:flex}}
