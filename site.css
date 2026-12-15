@@ -1,4 +1,4 @@
-@font-face{font-family:"Pretendard";src:url(fonts/pretendard.woff2?v=14ea186a) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(fonts/pretendard.woff2?v=ab24ac86) format("woff2");font-weight:100 900;font-display:swap}
 :root{--ink:#282321;--soft:#5d5753;--mute:#8a847f;--line:#d3cec6;--line2:#e9e4dc;--orange:#de4900;--orange-ui:#f2620f;--icon:#f0631a;--cream:#fcf8f1;--white:#fff;--wrap:1300px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -218,3 +218,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .faq-asof{margin:26px 0 0;font-size:14px;color:var(--soft)}
 @media (max-width:1380px){.faq-in{padding-left:60px;padding-right:40px}}
 @media (max-width:900px){.faq-in{padding:64px 23px 72px}.faq-home summary{font-size:16px}.faq-home details{padding:18px 2px}.faq-home details p{font-size:14.5px}.faq-asof{font-size:12.5px}}
+
+/* 문정 히어로: 사진 밝게, 문구 쪽(왼쪽)만 어둡게, 이달의 메뉴 사진 오른쪽으로 */
+.hero:not(.right) .slide img{filter:brightness(1.1) saturate(1.05)}
+.hero:not(.right)::after{background:linear-gradient(90deg,rgba(0,0,0,.5) 0,rgba(0,0,0,.32) 24%,rgba(0,0,0,.08) 46%,rgba(0,0,0,0) 60%),linear-gradient(180deg,rgba(0,0,0,.32) 0,rgba(0,0,0,0) 15%),linear-gradient(0deg,rgba(0,0,0,.18) 0,rgba(0,0,0,0) 18%)}
+.hero:not(.right) .slide.mo img{transform:scale(1.12) translateX(5%) translateY(4%);filter:brightness(1.08) saturate(1.06)}
+@media (max-width:900px){
+ .hero:not(.right)::after{background:linear-gradient(90deg,rgba(0,0,0,.46) 0,rgba(0,0,0,.22) 45%,rgba(0,0,0,0) 78%),linear-gradient(180deg,rgba(0,0,0,.26) 0,rgba(0,0,0,0) 14%),linear-gradient(0deg,rgba(0,0,0,.2) 0,rgba(0,0,0,0) 18%)}
+ .hero:not(.right) .slide.mo img{transform:none;object-position:34% center}
+}
